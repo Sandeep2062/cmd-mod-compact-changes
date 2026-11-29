@@ -1,0 +1,40 @@
+{
+  "name": "cmd-mod-compact-changes",
+  "version": "1.0.0",
+  "description": "Compact EDIT and WRITE tool rows in Command Code by keeping the one-line summary and hiding inline diffs and file previews",
+  "keywords": [
+    "command-code-mod",
+    "cmd-mod",
+    "cmd-mod-tool-row",
+    "compact-changes",
+    "tool-row"
+  ],
+  "author": {
+    "name": "Sandeep Khadka",
+    "email": "sandeepkhadka9090@gmail.com",
+    "url": "https://github.com/Sandeep2062"
+  },
+  "license": "CC-BY-NC-4.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sandeep2062/cmd-mod-compact-changes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sandeep2062/cmd-mod-compact-changes/issues"
+  },
+  "homepage": "https://github.com/Sandeep2062/cmd-mod-compact-changes#readme",
+  "commandcode": {
+    "mods": [
+      "./compact-edit-diff.ts",
+      "./compact-write-diff.ts"
+    ]
+  },
+  "files": [
+    "compact-edit-diff.ts",
+    "compact-write-diff.ts",
+    "install.sh",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
