@@ -131,3 +131,13 @@ Useful `tool_row` props: `toolName`, `displayName`, `input`, `status` (`pending`
 - The mods only restyle rows. They never change tool execution, permissions, or persisted data.
 - Command Code's built-in rendering truncates long output at ~10 lines and `ctrl+o` expands it; with these mods the body is not rendered at all, so there is nothing to expand.
 - If a future Command Code version changes the `tool_row` override API, the mod falls back harmlessly to the built-in row and reports a `mod_error` in `/mods`.
+
+## License
+
+Licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE).
+
+- **No commercial use** — you may not use this project, or any fork or derivative of it, for commercial purposes.
+- **Credit required** — if you fork, reuse, or redistribute it (or any part of it), you must credit **Sandeep Khadka** ([@Sandeep2062](https://github.com/Sandeep2062)) and link back to this repository.
+- **Indicate changes** — note if you modified the original.
+
+See [LICENSE](LICENSE) for the full text.
